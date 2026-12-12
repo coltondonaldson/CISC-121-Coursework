@@ -72,7 +72,7 @@ My final project, the Bubble Sort Sorting Coach, is a learning tool that helps t
 
 Through this project I learned how to break a program into separate parts (recorder, question maker, answer checker and interface), keep track of the app's progress with a state list, and show and hide parts of a Gradio interface depending on the current state of the app. 
 
-The biggest challenges were keeping each part of the app working when I changed the inputs of an old function, and figuring out how to use if/elif/else statements to condition the feedback for the user when there were upwards of half a different options for each user input. If I had to go back and retrospectively add variables to a function in a previously completed section, I found it challenging to ensure that I updated all subsequent appearances of the function when it was called upon in later sections. I often got errors when trying to launch the app while I was building it due to not updating the old functions when necessary. 
+The biggest challenges were keeping each part of the app working when I changed the inputs of an old function, and figuring out how to use if/elif/else statements to condition the feedback for the user when there were upwards of half a dozen different options for each user input. If I had to go back and retrospectively add variables to a function in a previously completed section, I found it challenging to ensure that I updated all subsequent appearances of the function when it was called upon in later sections. I often got errors when trying to launch the app while I was building it due to not updating the old functions when necessary. 
 
 I tested the app by playing full games on both sorts and every difficulty with a mix of correct, incorrect and blank answers at every step. These tests found an incorrect feedback message and a situation where the app would crash if I pressed submit after completing the sort. 
 
@@ -93,8 +93,8 @@ If I were to start this project again, I would make sure to test that every cell
 In the future, I would like to build on this application by: 
 - Adding more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same, I would just have to add the algorithm and new customized feedback
 - Showing the list visually, for example as bars, with the two elements being compared highlighted, instead of only as text
-- Add a hint option for Easy mode to assist beginners as they learn the algorithm
-- Add an optional scoring mode, such as keeping track of the user's streak of correct answers in a row, or their overall percentage of questions answered correctly
+- Adding a hint option for Easy mode to assist beginners as they learn the algorithm
+- Adding an optional scoring mode, such as keeping track of the user's streak of correct answers in a row, or their overall percentage of questions answered correctly
 - Adding a "try again" option that lets the user retry a wrong answer before the explanation and the correct answer are shown
 
 ## Wins
@@ -107,4 +107,4 @@ I am also proud of building an interface that is intuitive and easy to use, and 
 
 **Colton Donaldson**
 
-I am a fifth-year student majoring in Mathematics with a double minor in Economics and Statistics. I hope to work in quantitative finance, specifically quant research or portfolio management. Since both require some coding knowledge, I took this course as an elective in my final semester as I though it might be beneficial for my career. I already have experience in R from my statistics courses, and in Python from my economics courses and my undergraduate research (available on my GitHub), but I have never taken a formal coding class where coding is the primary focus. I have really enjoyed this course, it has strengthened my coding abilities immensely, and I hope you enjoy playing around with my final project!
+I am a fifth-year student majoring in Mathematics with a double minor in Economics and Statistics. I hope to work in quantitative finance, specifically quant research or portfolio management. Since both require some coding knowledge, I took this course as an elective in my final semester as I thought it might be beneficial for my career. I already have experience in R from my statistics courses, and in Python from my economics courses and my undergraduate research (available on my GitHub), but I have never taken a formal coding class where coding is the primary focus. I have really enjoyed this course and it has strengthened my coding abilities immensely, and I hope you enjoy playing around with my final project!
