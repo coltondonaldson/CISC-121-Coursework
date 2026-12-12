@@ -81,7 +81,7 @@ I tested the app by playing full games on both sorts and every difficulty with a
 | Test Case | Expected Result | Initial Result | Final Status |
 |---|---|---|---|
 | Press Submit without choosing an answer | A message asks for an answer | Successful | Pass |
-| Answer the "another pass" question in a descending sort | The next question appears | Successful | Pass |
+| Choose two elements that are not neighbours | Feedback explains that bubble sort only compares neighbouring elements | Successful | Pass |
 | Answer "Yes" on a step that should not be swapped | Feedback says the pair should not be swapped, with the reason | Feedback said the pair should be swapped | Fixed |
 | Press Submit after the sort is finished | A message says to change the settings and press Start | Not handled before I added a check | Fixed |
 | Play a full game on each sort type and difficulty | The sort finishes with a completion message | Successful | Pass |
