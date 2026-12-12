@@ -86,10 +86,12 @@ If I were to start this project again, I would make sure to test that every cell
 
 ## Opportunities
 
-- The game state is shared by everyone using the app at once. Using Gradio's `gr.State` would give each user their own game
-- Add more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same
-- Add a hint option for Easy mode, show how many swaps each pass had, and add optional scoring
-- Deploy the app on Hugging Face so it runs without installing anything
+In the future, I would like to build on this application by: 
+- Add more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same, I would just have to add the algorithm and new customized feedback
+- Showing the list visually, for example as bars, with the two elements being compared highlighted, instead of only as text
+- Add a hint option for Easy mode to assist beginners as they learn the algorithm
+- Add an optional scoring mode, such as keeping track of the user's streak of correct answers in a row, or their overall percentage of questions answered correctly
+- Adding a "try again" option that lets the user retry a wrong answer before the explanation and the correct answer are shown
 
 ## Wins
 
