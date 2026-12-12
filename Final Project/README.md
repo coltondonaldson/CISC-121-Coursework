@@ -87,7 +87,7 @@ If I were to start this project again, I would make sure to test that every cell
 ## Opportunities
 
 In the future, I would like to build on this application by: 
-- Add more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same, I would just have to add the algorithm and new customized feedback
+- Adding more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same, I would just have to add the algorithm and new customized feedback
 - Showing the list visually, for example as bars, with the two elements being compared highlighted, instead of only as text
 - Add a hint option for Easy mode to assist beginners as they learn the algorithm
 - Add an optional scoring mode, such as keeping track of the user's streak of correct answers in a row, or their overall percentage of questions answered correctly
@@ -95,46 +95,12 @@ In the future, I would like to build on this application by:
 
 ## Wins
 
-- Built a working interactive app from scratch with two sort directions and three difficulty levels
-- Every wrong answer gets a specific explanation that is adapted to the answer to help the user learn most effectively
-- Created an interface that is intuitive and easy to use
-- Was able to easily add the descending bubble sort option since the code structure was split into separate parts, so I only had to write a new recorder and add it to the interface
+I am particularly proud of being able to provide custom feedback to the user for each common mistake that is made. This is what I feel like truly separates my tool and makes it more of a coach instead of just a simulation. I really enjoyed getting to play with the final product and experiment with each of the different feedback responses while working through each list. 
+
+I am also proud of building an interface that is intuitive and easy to use, and adding different sort types and difficulty levels so that the user can have some variety while using the sorting coach. 
 
 ## About the Developer
 
 **Colton Donaldson**
 
-CISC-121 | Queen's University
-
-## Acknowledgements
-
-- Gradio, for the interface library, and the CISC 121 lectures on Gradio (Lecture 15) and bubble sort (Lecture 16)
-- Claude (Anthropic), used as a programming assistant. See the AI Use Disclosure below
-
-## AI Use Disclosure
-
-I used Claude (Sonnet 5.5) as a programming assistant throughout this project.
-
-**What I did myself:**
-- Came up with the project idea: a sorting coach that quizzes the user on the steps of bubble sort
-- Designed how the app works: each question type, no scoring, and the explanations after each wrong answer
-- Designed the Easy, Medium and Hard difficulty levels and chose to use random lists of unique numbers
-- Decided to add a descending sort function and a sort type selection to the gradio interface
-- Wrote the bubble sort step recorders (ascending and descending) using the approach from Lecture 16
-- Wrote the feedback messages, the code comments and the notebook descriptions
-- Decided how the interface should look and behave, tested the app, and chose what to change
-- Set up and managed the GitHub repository and wrote the details of this README
-
-**How AI helped:**
-- Helped plan the structure, including splitting the code into a recorder, question maker, answer checker and final interface
-- Helped debug errors, such as a copy bug in the recorder, argument mismatches between functions, and an indentation error
-- Wrote or fixed code for some parts of the Gradio interface, including how to show or hide dropdowns
-- Reviewed and suggested edits to the wording of the feedback the function gives after each answer
-- Reviewed my comments and notebook descriptions for accuracy
-- Created the outline for the README
-
-**Features used that were not covered in class**:
-- Showing and hiding dropdowns, buttons and text boxes as the question changes
-- Changing the dropdown choices and clearing the previous selection for each new question asked
-- Functions that return an update for several components at once
-- The random module, including picking unique numbers for the lists (although I have experience using this module in my undergraduate research)
+I am a fifth-year student majoring in Mathematics with a double minor in Economics and Statistics. I hope to work in quantitative finance, specifically quant research or portfolio management. Since both require some coding knowledge, I took this course as an elective in my final semester as I though it might be beneficial for my career. I already have experience in R from my statistics courses, and in Python from my economics courses and my undergraduate research (available on my GitHub), but I have never taken a formal coding class where coding is the primary focus. I have really enjoyed this course, it has strengthened my coding abilities immensely, and I hope you enjoy playing around with my final project!
