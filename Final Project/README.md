@@ -91,7 +91,7 @@ If I were to start this project again, I would make sure to test that every cell
 ## Opportunities
 
 In the future, I would like to build on this application by: 
-- Adding more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same, I would just have to add the algorithm and new customized feedback
+- Adding more algorithms, such as selection sort and insertion sort, since the question and checker structure would stay the same and I would only have to add the algorithm and new customized feedback
 - Showing the list visually, for example as bars, with the two elements being compared highlighted, instead of only as text
 - Adding a hint option for Easy mode to assist beginners as they learn the algorithm
 - Adding an optional scoring mode, such as keeping track of the user's streak of correct answers in a row, or their overall percentage of questions answered correctly
@@ -107,4 +107,4 @@ I am also proud of building an interface that is intuitive and easy to use, and 
 
 **Colton Donaldson**
 
-I am a fifth-year student majoring in Mathematics with a double minor in Economics and Statistics. I hope to work in quantitative finance, specifically quant research or portfolio management. Since both require some coding knowledge, I took this course as an elective in my final semester as I thought it might be beneficial for my career. I already have experience in R from my statistics courses, and in Python from my economics courses and my undergraduate research (available on my GitHub), but I have never taken a formal coding class where coding is the primary focus. I have really enjoyed this course and it has strengthened my coding abilities immensely, and I hope you enjoy playing around with my final project!
+I am a fifth-year student majoring in Mathematics with a double minor in Economics and Statistics. I hope to work in quantitative finance, specifically quant research or portfolio management. Since both require some coding knowledge, I took this course as an elective in my final semester as I thought it might be beneficial for my career. I already have experience in R from my statistics courses, and in Python from my economics courses and my undergraduate research (available on my GitHub), but I have never taken a formal coding class where coding is the primary focus. I have really enjoyed this course and it has strengthened my coding abilities immensely. I hope you enjoy playing around with my final project!
