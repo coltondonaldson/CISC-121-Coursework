@@ -12,13 +12,17 @@ My final project, the Bubble Sort Sorting Coach, is a learning tool that helps t
 
 ## Screenshots
 
-*Figure 1: Main application interface.*
+*Figure 1: Start screen, where the user chooses a sort type and difficulty.*
+<img width="1019" height="330" alt="image" src="https://github.com/user-attachments/assets/c23e2f64-3717-48c5-8bf8-bfcc7bf0c419" />
 
-[DRAG SCREENSHOT HERE]
+*Figure 2: Feedback explaining a wrong answer, followed by the next question.*
+<img width="982" height="356" alt="image" src="https://github.com/user-attachments/assets/fc25083b-1dbe-4cd9-803f-68ec1d3fedc5" />
 
-*Figure 2: A question with the feedback from the previous answer.*
+*Figure 3: Feedback after an end-of-pass answer, followed by the first question of the next pass.*
+<img width="991" height="450" alt="image" src="https://github.com/user-attachments/assets/f9afe27b-1498-4fbf-a073-40a1cb38eec7" />
 
-[DRAG SCREENSHOT HERE]
+*Figure 4: The completed sort.*
+<img width="988" height="215" alt="image" src="https://github.com/user-attachments/assets/15be388b-c198-406b-b76f-f8bc2b292ddd" />
 
 ## Features
 
