@@ -4,7 +4,7 @@
 
 ## 🎬 Demo Video
 
-[PASTE VIDEO LINK HERE]
+The demo video for my Bubble Sort Sorting Coach can be found here: https://drive.google.com/file/d/1jirqO-I9gJ5lu-AXAGvZ2jT1cCZaXMdx/view?usp=sharing. 
 
 ## Project Description
 
